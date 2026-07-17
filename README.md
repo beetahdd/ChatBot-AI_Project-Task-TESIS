@@ -92,4 +92,4 @@ Modif _system prompt_-nya ya. Tambahin instruksi (_guardrails_) berupa _Scope Li
 1. **Pengerjaan Kuis:** Kerjakan soal sesuai dengan panduan diatas.
 2. **Testing di Swagger:** Setelah itu lakukan testing di swagger, lalu untuk input dan outputnya di screenshot.
 3. **Update README:** Taruh screenshot tadi persis di bawah poin masing-masing soal di file `README.md`.
-4. **Push & Submit:** _Commit_ dan _push_ hasil pengerjaan ke GitHub masing-masing. Lalu kirimkan link github masing masing ke dalam form pengumpulan tugas yang sudah disiapkan
+4. **Push & Submit:** _Commit_ dan _push_ hasil pengerjaan ke GitHub masing-masing. Lalu kirimkan link github masing masing ke dalam form pengumpulan tugas yang sudah disiapkan. https://forms.gle/FAuAn7xrmV4dQLDZ6
