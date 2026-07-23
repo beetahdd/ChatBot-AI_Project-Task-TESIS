@@ -111,7 +111,8 @@ service.py : line 108-111
 Experiment
 <p><img src="img/exp_in.png" width="400"></p>
 <p><img src="img/exp_out.png" width="400"></p>
-
+<p><img src="img/exp2_in.png" width="400"></p>
+<p><img src="img/exp2_out.png" width="400"></p>
 ---
 
 ## Catatan Pengumpulan
