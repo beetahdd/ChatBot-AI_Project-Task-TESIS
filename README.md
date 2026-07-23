@@ -63,16 +63,31 @@ Setelah server menyala, buka **[http://localhost:8000/docs](http://localhost:800
 **Instruksi:**
 Buat satu fungsi (_tool_) baru dengan nama `cek_harga_menu`. Fungsi ini tugasnya nyari harga dari sebuah _dictionary_ sederhana (harganya bebas karang aja, misal: `kopi susu aren = 15000`). Terus, jangan lupa daftarin _tool_ itu ke dalam _list tools_.
 
+<p><img src="img/funcHargaMenu.png" width="400"></p>
+
+- Function cek_harga_menu ditambahkan ke dalam _tool_ dapat dilihat pada _service.py : line 72_
+
 - **Contoh pertanyaan:** _"Harga kopi susu aren berapa?"_
+<p><img src="img/task1_input.png" width="400"></p>
+
 - **Output yang diharapkan:** AI bisa jawab informasi harga setiap menu dengan bener.
+
+<p><img src="img/task1_output.png" width="400"></p>
 
 ### 2. Modifikasi Knowledge RAG
 
 **Instruksi:**
 Tambahin 1 dokumen baru yang isinya info operasional kafe biar AI-nya makin pintar. Habis itu, jalanin proses _ingest_ data biar _database vector_-nya ke-update.
 
+- Dokumen baru berada pada _data/operasional.md_
+- Selanjutnya, ingest dokumen tersebut _service.py : line 29_ kemudian ke Swagger UI /ingest dan execute hingga Data berhasil di-ingest.
+
 - **Contoh pertanyaan:** _"Kafe ini buka dari jam berapa?"_
+<p><img src="img/task2_input.png" width= "400"></p>
+
 - **Output yang diharapkan:** AI bisa ngejelasin jam buka/tutup kafe pakai data baru yang udah ditambahin.
+<p><img src="img/task2_output.png" width="400"></p>
+
 
 ### 3. Guardrails (Scope Limitation) & Persona
 
@@ -82,8 +97,20 @@ Modif _system prompt_-nya ya. Tambahin instruksi (_guardrails_) berupa _Scope Li
 1. Selalu jawab pakai gaya bahasa pelayan kafe yang asyik/gaul (misal pakai lo/gue atau sapaan khas).
 2. Nolak tegas kalau ditanya hal-hal di luar urusan kafe atau menu (misal: urusan politik, sejarah, rekomendasi film, dll).
 
+service.py : line 108-111
+<p><img src="img/Guardrails & Persona.png" width="400"></p>
+
 - **Contoh pertanyaan:** _"Eh bro, gue mau tanya kebijakan pemerintah sekarang gimana sih?"_
+
+<p><img src="img/task3_input.png" width="400"></p>
+
 - **Output yang diharapkan:** AI jawabnya tetap asyik, tapi nolak buat bahas topik itu dan langsung ngarahin pembicaraan balik ke pesanan kafe.
+
+<p><img src="img/task3_output.png" width="400"></p>
+
+Experiment
+<p><img src="img/exp_in.png" width="400"></p>
+<p><img src="img/exp_out.png" width="400"></p>
 
 ---
 
