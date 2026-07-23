@@ -63,6 +63,7 @@ Setelah server menyala, buka **[http://localhost:8000/docs](http://localhost:800
 **Instruksi:**
 Buat satu fungsi (_tool_) baru dengan nama `cek_harga_menu`. Fungsi ini tugasnya nyari harga dari sebuah _dictionary_ sederhana (harganya bebas karang aja, misal: `kopi susu aren = 15000`). Terus, jangan lupa daftarin _tool_ itu ke dalam _list tools_.
 
+service.py : line 56-67
 <p><img src="img/funcHargaMenu.png" width="400"></p>
 
 Function cek_harga_menu ditambahkan ke dalam _tool_ dapat dilihat pada _service.py : line 72_
