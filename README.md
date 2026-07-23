@@ -65,7 +65,7 @@ Buat satu fungsi (_tool_) baru dengan nama `cek_harga_menu`. Fungsi ini tugasnya
 
 <p><img src="img/funcHargaMenu.png" width="400"></p>
 
-- Function cek_harga_menu ditambahkan ke dalam _tool_ dapat dilihat pada _service.py : line 72_
+Function cek_harga_menu ditambahkan ke dalam _tool_ dapat dilihat pada _service.py : line 72_
 
 - **Contoh pertanyaan:** _"Harga kopi susu aren berapa?"_
 <p><img src="img/task1_input.png" width="400"></p>
@@ -79,8 +79,8 @@ Buat satu fungsi (_tool_) baru dengan nama `cek_harga_menu`. Fungsi ini tugasnya
 **Instruksi:**
 Tambahin 1 dokumen baru yang isinya info operasional kafe biar AI-nya makin pintar. Habis itu, jalanin proses _ingest_ data biar _database vector_-nya ke-update.
 
-- Dokumen baru berada pada _data/operasional.md_
-- Selanjutnya, ingest dokumen tersebut _service.py : line 29_ kemudian ke Swagger UI /ingest dan execute hingga Data berhasil di-ingest.
+Dokumen baru berada pada _data/operasional.md_
+Selanjutnya, ingest dokumen tersebut _service.py : line 29_ kemudian ke Swagger UI /ingest dan execute hingga Data berhasil di-ingest.
 
 - **Contoh pertanyaan:** _"Kafe ini buka dari jam berapa?"_
 <p><img src="img/task2_input.png" width= "400"></p>
